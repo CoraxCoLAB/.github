@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerability Disclosure
+    url: https://github.com/CoraxCoLAB/.github/blob/main/SECURITY.md
+    about: Report cryptographic, daemon, or security vulnerabilities privately — never in a public issue.
+  - name: Corax CoLAB Website & Consulting
+    url: https://coraxcolab.com
+    about: Learn more about Corax CoLAB (Gothenburg, Sweden) or reach out for commercial and R&D inquiries.
+  - name: Support & Community Guide
+    url: https://github.com/CoraxCoLAB/.github/blob/main/SUPPORT.md
+    about: Find the right channel for technical questions, discussions, and project support.

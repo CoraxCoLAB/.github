@@ -1,0 +1,78 @@
+name: Bug Report
+description: Report a bug or unexpected behavior in a Corax CoLAB project.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for reporting an issue to **Corax CoLAB**. Please provide clear reproduction details so we can investigate quickly.
+        **Note:** If this is a security vulnerability (e.g., key leakage, signature bypass, or entropy failure), do **not** open a public issue—report it via GitHub Private Vulnerability Reporting per our [Security Policy](https://github.com/CoraxCoLAB/.github/blob/main/SECURITY.md).
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Target Platform
+      description: Which platform or architecture are you running on?
+      options:
+        - Linux x86_64
+        - Linux ARM64 (e.g., Raspberry Pi 5 / Edge Node)
+        - macOS (Apple Silicon / Intel)
+        - Docker / OCI Container
+        - GitHub Actions CI
+    validations:
+      required: true
+
+  - type: input
+    id: versions
+    attributes:
+      label: Software & Runtime Versions
+      description: Include the project version/commit SHA, Python version (3.11+), and OS/kernel version.
+      placeholder: "e.g., v0.4.2 (abc1234), Python 3.11.9, Debian 12 / Linux 6.6.31-rpi"
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description
+      description: A clear and concise description of what went wrong.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Exact commands, configuration, or minimal code snippet needed to reproduce the issue.
+      placeholder: |
+        1. Configure ...
+        2. Run `...`
+        3. Observe ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_vs_actual
+    attributes:
+      label: Expected vs. Actual Behavior
+      description: What you expected to happen and what actually happened.
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Tracebacks
+      description: Paste relevant logs, stack traces, or Prometheus/SARIF output (redact any secrets or keys).
+      render: shell
+
+  - type: checkboxes
+    id: confirmations
+    attributes:
+      label: Pre-Submission Checklist
+      options:
+        - label: I have confirmed this is not a security vulnerability requiring private disclosure.
+          required: true
+        - label: I have searched existing issues to ensure this is not a duplicate.
+          required: true

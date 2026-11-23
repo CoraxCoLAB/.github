@@ -1,0 +1,53 @@
+name: Feature Request
+description: Propose a new capability, standard alignment, or enhancement for a Corax CoLAB project.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting an improvement to **Corax CoLAB**!
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem Statement
+      description: What technical challenge, workflow gap, or deployment constraint are you trying to solve?
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: Describe the feature, API, CLI flag, or architectural change you have in mind.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: standards
+    attributes:
+      label: Relevant Standards / Ecosystem (if applicable)
+      multiple: true
+      options:
+        - NIST FIPS 203 / 204 (ML-KEM / ML-DSA)
+        - NIST SP 800-22 / 800-90B
+        - CycloneDX 1.6 / SARIF 2.1.0
+        - MQTT / ROS 2
+        - Qiskit / Quantum Cloud
+        - Linux Kernel / ARM64 Edge
+        - Other / Not Applicable
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you evaluated any workarounds or alternative designs?
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution Interest
+      options:
+        - label: I am willing to submit a pull request for this feature (following CONTRIBUTING.md).
+          required: false
