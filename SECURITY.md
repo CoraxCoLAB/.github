@@ -21,7 +21,7 @@ Please report vulnerabilities privately using **GitHub Private Vulnerability Rep
 2. Select the **Security** tab.
 3. Click **Advisories** -> **Report a vulnerability**.
 
-If Private Vulnerability Reporting is unavailable on a specific repository, contact **Corax CoLAB** via [https://coraxcolab.com](https://coraxcolab.com) or reach out to Lead Developer **Pelle Nyberg** ([`@PelleNybe`](https://github.com/PelleNybe)) to establish an encrypted channel.
+If Private Vulnerability Reporting is unavailable on a specific repository, email **[`info@coraxcolab.com`](mailto:info@coraxcolab.com)** or contact **Corax CoLAB** via [https://coraxcolab.com](https://coraxcolab.com) / Lead Developer **Pelle Nyberg** ([`@PelleNybe`](https://github.com/PelleNybe)) to establish an encrypted channel.
 
 ### What to Include
 

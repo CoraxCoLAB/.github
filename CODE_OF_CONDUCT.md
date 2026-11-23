@@ -36,7 +36,7 @@ This Code of Conduct applies within all **Corax CoLAB** community spaces, includ
 
 ## Enforcement
 
-Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the Corax CoLAB leadership team through our organization contact channels at [https://coraxcolab.com](https://coraxcolab.com) or by contacting Lead Developer **Pelle Nyberg** via GitHub ([`@PelleNybe`](https://github.com/PelleNybe)).
+Instances of abusive, harassing, or otherwise unacceptable behavior may be reported to the Corax CoLAB leadership team at **[`info@coraxcolab.com`](mailto:info@coraxcolab.com)**, via [https://coraxcolab.com](https://coraxcolab.com), or by contacting Lead Developer **Pelle Nyberg** via GitHub ([`@PelleNybe`](https://github.com/PelleNybe)).
 
 All complaints will be reviewed and investigated promptly and fairly. All community leaders are obligated to respect the privacy and security of the reporter of any incident.
 

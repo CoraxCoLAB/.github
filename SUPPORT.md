@@ -25,5 +25,7 @@ Welcome to **Corax CoLAB**! Here is where to find help, report issues, and conne
 
 For commercial partnerships, audits, or consulting inquiries:
 
-- **Website**: [https://coraxcolab.com](https://coraxcolab.com)
-- **Founder & Lead Developer**: Pelle Nyberg ([`@PelleNybe`](https://github.com/PelleNybe))
+- **Email**: [`info@coraxcolab.com`](mailto:info@coraxcolab.com)
+- **Website & Docs**: [https://coraxcolab.com](https://coraxcolab.com) ([Documentation](https://coraxcolab.com/en/docs) · [Support](https://coraxcolab.com/en/support))
+- **Founder & Lead Developer**: Pelle Nyberg ([`@PelleNybe`](https://github.com/PelleNybe) · [LinkedIn](https://www.linkedin.com/in/pellenyberg))
+- **Community Channels**: [LinkedIn](https://www.linkedin.com/company/corax-colab) · [X (`@Corax_CoLAB`)](https://x.com/Corax_CoLAB) · [YouTube (`@CoraxCoLAB`)](https://www.youtube.com/@CoraxCoLAB)

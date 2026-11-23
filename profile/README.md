@@ -72,11 +72,12 @@ flowchart LR
 <details>
 <summary><strong>🌱 Broader Deep Tech & AgTech Mission</strong></summary>
 
-Beyond post-quantum security tooling, Corax CoLAB develops autonomous edge AI and robotics systems designed to operate reliably in demanding physical environments—**from silicon to soil**:
+Beyond post-quantum security tooling, Corax CoLAB engineers sovereign, local-first cyber-physical systems—**from silicon to soil**:
 
-- **Autonomous Edge AI**: Deploying low-latency computer vision and sensor fusion on **Raspberry Pi 5** paired with **Hailo-8L** AI accelerators for field-ready inference without cloud dependency.
-- **Robotics & Telemetry**: Integrating **ROS 2** control loops with intermittent-connectivity store-and-forward telemetry so autonomous platforms remain observable and secure in remote deployments.
-- **The GAP Platform**: Advancing precision agricultural intelligence and field automation through the **GAP** platform, bridging ruggedized edge hardware, spatial telemetry, and practical grower workflows.
+- **GAP (Green Automated Platform)**: 100% on-premises orchestration platform with decentralized CBBA swarm task auctioning, kernel-level **B.A.T.M.A.N.-adv** Layer-2 mesh (`bat0`), **AAS v3.0 / RAMI 4.0** digital twins, and **ROS 2 Jazzy + Gazebo Harmonic** Sim2Real pipelines.
+- **4-Unit Autonomous Swarm**: **GAPbot** (18-DOF bionic hexapod with STANAG 4680 SFCW GPR/EMI demining & VRA), **GAPcrawler** (18.5 kg tracked manipulator with 30 kg crane & Ultrasonic NDT), **GAPdrone** (14.2 kg MTOW UAV with 5.5 kg magnetic airlift winch, FLIR thermal & FAST-LIO2 SLAM), and **GAPpod** (2.4 kW solar off-grid base station with <45s pneumatic battery swap).
+- **Sub-15ms Edge AI**: Deploying computer vision and sensor fusion on **Raspberry Pi 5** and **Hailo-15/8L** NPUs (26 TOPS) with zero cloud dependency.
+- **More Open Source**: Explore the public GAP Ecosystem showcase ([`CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot`](https://github.com/PelleNybe/CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot)) and [`Crypto-MCP-Server---by-Corax-CoLAB`](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB).
 
 </details>
 
@@ -95,5 +96,6 @@ All repositories under **Corax CoLAB** inherit organization-wide governance, sec
 
 ## 👤 Creators & Leadership
 
-- **Organization**: [Corax CoLAB](https://coraxcolab.com) — Gothenburg, Sweden
-- **Founder & Lead Developer**: Pelle Nyberg ([GitHub: `@PelleNybe`](https://github.com/PelleNybe))
+- **Organization**: [Corax CoLAB](https://coraxcolab.com) — Gothenburg, Sweden ([Docs](https://coraxcolab.com/en/docs) · [Open Source](https://coraxcolab.com/en/open-source) · [`info@coraxcolab.com`](mailto:info@coraxcolab.com))
+- **Founder & Lead Developer**: Pelle Nyberg ([GitHub: `@PelleNybe`](https://github.com/PelleNybe) · [LinkedIn](https://www.linkedin.com/in/pellenyberg))
+- **Channels**: [LinkedIn](https://www.linkedin.com/company/corax-colab) · [X (`@Corax_CoLAB`)](https://x.com/Corax_CoLAB) · [YouTube (`@CoraxCoLAB`)](https://www.youtube.com/@CoraxCoLAB)
