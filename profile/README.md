@@ -1,20 +1,38 @@
 <div align="center">
 
+<!-- TIPS: Ladda upp en banner (t.ex. 1280x320 px) i mappen .github/assets/ eller länka direkt till en bild på coraxcolab.com -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CoraxCoLAB/.github/main/assets/banner-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CoraxCoLAB/.github/main/assets/banner-light.png">
+  <img alt="Corax CoLAB Banner" src="https://raw.githubusercontent.com/CoraxCoLAB/.github/main/assets/banner-dark.png" width="100%">
+</picture>
+
 # Corax CoLAB
 
-**Intelligent Automation, Edge AI, Robotics & Post-Quantum Security — From Silicon to Soil**
+**Intelligent Automation, Edge AI, Autonomous Robotics & Post-Quantum Security — From Silicon to Soil**
 
 [![Website](https://img.shields.io/badge/Website-coraxcolab.com-0A66C2?style=for-the-badge&logo=google-chrome&logoColor=white)](https://coraxcolab.com)
-[![Focus](https://img.shields.io/badge/Focus-Post--Quantum_Security-6B21A8?style=for-the-badge&logo=shield&logoColor=white)](#-corax-post-quantum-security-suite)
-[![Edge AI](https://img.shields.io/badge/Edge_AI_%26_Robotics-ROS_2_%7C_Hailo--8L-0F766E?style=for-the-badge&logo=ros&logoColor=white)](#-engineering--mission)
-[![Platform](https://img.shields.io/badge/Platform-Linux_%7C_ARM64-E95420?style=for-the-badge&logo=linux&logoColor=white)](#-engineering--mission)
-[![Open Source](https://img.shields.io/badge/Open_Source-Apache_2.0_%7C_MIT-16A34A?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](#-corax-post-quantum-security-suite)
+[![Docs](https://img.shields.io/badge/Docs-coraxcolab.com%2Fen%2Fdocs-1E293B?style=for-the-badge&logo=readthedocs&logoColor=white)](https://coraxcolab.com/en/docs)
+[![Open Source](https://img.shields.io/badge/Open_Source-Apache_2.0_%7C_MIT-16A34A?style=for-the-badge&logo=opensourceinitiative&logoColor=white)](https://coraxcolab.com/en/open-source)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Corax_CoLAB-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/corax-colab)
+[![YouTube](https://img.shields.io/badge/YouTube-%40CoraxCoLAB-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@CoraxCoLAB)
+
+<br>
+
+[🛡️ Post-Quantum Suite](#-corax-post-quantum-security-suite) •
+[🤖 GAP & Autonomous Swarm](#-gap--autonomous-edge-robotics) •
+[🚀 Featured Founder Repos](#-featured-projects-from-pellenybe) •
+[🧰 Tech Stack](#-technology-stack--standards) •
+[🧭 Governance](#-organization--community-standards)
 
 </div>
 
 ---
 
-**Corax CoLAB** is a deep-tech engineering lab based in Gothenburg, Sweden, building resilient open-source infrastructure at the intersection of **post-quantum cryptography**, **autonomous edge AI**, and **industrial & agricultural robotics**.
+**Corax CoLAB** is a deep-tech engineering lab based in Gothenburg, Sweden, building sovereign, local-first open-source infrastructure at the intersection of **post-quantum cryptography**, **sub-15ms edge AI**, and **industrial & agricultural robotics**.
+
+> [!NOTE]
+> **Looking for our full R&D portfolio?** Core organizational infrastructure lives here under **`@CoraxCoLAB`**, while foundational robotics, GAP ecosystem showcases, and experimental AI/MCP tools are actively maintained by founder Pelle Nyberg under [**`@PelleNybe`**](https://github.com/PelleNybe).
 
 ---
 
@@ -29,7 +47,7 @@ flowchart LR
     end
 
     subgraph SupplyChain["2. Source & CI/CD Supply Chain"]
-        CB["cbom-guard\n(Tree-sitter AST + CycloneDX 1.6 CBOM + SARIF)"]
+        CB["cbom-guard\n(Tree-sitter AST + CycloneDX 1.6 + SARIF)"]
     end
 
     subgraph Edge["3. Edge & Robotics Telemetry"]
@@ -41,15 +59,15 @@ flowchart LR
     end
 
     QE -->|"Hardened /dev/urandom"| PQ
-    CB -->|"Audits Cryptographic Posture"| PQ
-    CB -->|"Audits Cryptographic Posture"| QC
-    PQ -->|"PQC-Authenticated Edge Data"| QuantumCloud
+    CB -->|"Audits Crypto Posture"| PQ
+    CB -->|"Audits Crypto Posture"| QC
+    PQ -->|"PQC-Authenticated Telemetry"| QuantumCloud
 ```
 
 ### Suite Overview
 
 | Repository | Purpose | Key Capabilities & Standards | License |
-| :--- | :--- | :--- | :--- |
+| :--- | :--- | :--- | :---: |
 | [**`pq-edge-bridge`**](https://github.com/CoraxCoLAB/pq-edge-bridge) | Post-Quantum Telemetry Bridge for Edge & IoT | `ML-KEM-768`, `ML-DSA-65`, MQTT, ROS 2, SQLite store-and-forward | `Apache-2.0` |
 | [**`cbom-guard`**](https://github.com/CoraxCoLAB/cbom-guard) | Automated PQC Codebase Scanner & GitHub Action | Tree-sitter AST, CycloneDX 1.6 CBOM, SARIF, Python / C++ / Go / JS / X.509 | `MIT` |
 | [**`qcloak-proxy`**](https://github.com/CoraxCoLAB/qcloak-proxy) | Privacy Proxy for Cloud Quantum Computers | Qiskit obfuscation, circuit cutting, FastAPI, `BackendV2` plugin | `Apache-2.0` |
@@ -57,27 +75,121 @@ flowchart LR
 
 ---
 
-## ⚙️ Engineering & Mission
+## 🤖 GAP & Autonomous Edge Robotics
+
+**GAP (Green Automated Platform)** is a 100% on-premises cyber-physical orchestration platform engineered for unstructured environments—forestry, precision agriculture, and industrial inspection—with **zero cloud dependency**.
+
+```mermaid
+flowchart TB
+    subgraph Mesh["B.A.T.M.A.N.-adv Layer-2 Mesh (bat0) + PQC Telemetry"]
+        direction LR
+        Bot["🕷️ GAPbot\n18-DOF Hexapod\nGPR/EMI & VRA"]
+        Crawler["🚜 GAPcrawler\n18.5 kg Tracked\n30 kg Crane & NDT"]
+        Drone["🚁 GAPdrone\n14.2 kg UAV\nWinch, FLIR & SLAM"]
+    end
+
+    subgraph Base["☀️ GAPpod — Off-Grid Base Station"]
+        Power["2.4 kW Solar + <45s Pneumatic Battery Swap"]
+        Core["GAP Orchestrator\nCBBA Swarm Auctioning | AAS v3.0 / RAMI 4.0"]
+    end
+
+    subgraph EdgeAI["⚡ Sub-15ms Edge AI & Sim2Real"]
+        NPU["Raspberry Pi 5 + Hailo-15/8L (26 TOPS)"]
+        Sim["ROS 2 Jazzy + Gazebo Harmonic"]
+    end
+
+    Bot <--> Mesh
+    Crawler <--> Mesh
+    Drone <--> Mesh
+    Mesh <--> Core
+    NPU --> Bot
+    NPU --> Drone
+    Sim -.->|"Sim2Real Transfer"| Core
+```
+
+### The 4-Unit Autonomous Swarm
+
+| Unit | Platform Class | Key Payload & Capabilities |
+| :--- | :--- | :--- |
+| **🕷️ GAPbot** | 18-DOF Bionic Hexapod | Unstructured terrain navigation, STANAG 4680 SFCW GPR/EMI demining & Variable Rate Application (VRA) |
+| **🚜 GAPcrawler** | 18.5 kg Tracked Manipulator | Heavy-duty field intervention with 30 kg crane capacity & Ultrasonic Non-Destructive Testing (NDT) |
+| **🚁 GAPdrone** | 14.2 kg MTOW Autonomous UAV | 5.5 kg magnetic airlift winch, FLIR thermal imaging & FAST-LIO2 LiDAR SLAM |
+| **☀️ GAPpod** | Autonomous Off-Grid Base Station | 2.4 kW solar microgrid, local compute hub & `<45s` pneumatic battery swap |
+
+<!-- TIPS: Här kan du lägga in en horisontell bildrad med foton/renderingar från coraxcolab.com:
+<p align="center">
+  <img src="https://coraxcolab.com/path-to-gapbot.jpg" width="24%" alt="GAPbot" />
+  <img src="https://coraxcolab.com/path-to-gapcrawler.jpg" width="24%" alt="GAPcrawler" />
+  <img src="https://coraxcolab.com/path-to-gapdrone.jpg" width="24%" alt="GAPdrone" />
+  <img src="https://coraxcolab.com/path-to-gappod.jpg" width="24%" alt="GAPpod" />
+</p>
+-->
+
+---
+
+## 🚀 Featured Projects from `@PelleNybe`
+
+In addition to the repositories hosted directly in this organization, core GAP showcases, Edge AI architectures, and MCP tooling are developed and published under founder [**`@PelleNybe`**](https://github.com/PelleNybe):
+
+<div align="center">
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <a href="https://github.com/PelleNybe/CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PelleNybe&repo=CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="GAP & GAPbot Showcase" />
+      </a>
+    </td>
+    <td align="center" width="50%">
+      <a href="https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=PelleNybe&repo=Crypto-MCP-Server---by-Corax-CoLAB&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Crypto MCP Server" />
+      </a>
+    </td>
+  </tr>
+  <!-- TIPS: Duplicera en <tr>...</tr>-rad här om du vill lägga till fler repon från github.com/PelleNybe -->
+</table>
+</div>
+
+| Project (`@PelleNybe`) | Domain | Highlights |
+| :--- | :--- | :--- |
+| [**`CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot`**](https://github.com/PelleNybe/CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot) | Edge AI & Robotics | Public showcase of the GAP orchestration platform, hexapod robotics & Sim2Real architecture |
+| [**`Crypto-MCP-Server---by-Corax-CoLAB`**](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB) | AI Agents & Cryptography | Model Context Protocol (MCP) server for cryptographic operations & tooling |
+
+---
+
+## 🧰 Technology Stack & Standards
+
+<div align="center">
+
+**Robotics, Edge AI & Hardware**  
+![ROS 2](https://img.shields.io/badge/ROS_2-Humble_%7C_Jazzy-22314E?style=flat-square&logo=ros&logoColor=white)
+![Gazebo](https://img.shields.io/badge/Gazebo-Harmonic-F58113?style=flat-square&logo=gazebo&logoColor=white)
+![Raspberry Pi 5](https://img.shields.io/badge/Raspberry_Pi_5-ARM64-A22846?style=flat-square&logo=raspberrypi&logoColor=white)
+![Hailo NPU](https://img.shields.io/badge/Hailo--8L_%2F_15-26_TOPS_Edge_AI-0F766E?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-Ubuntu_%7C_Kernel-E95420?style=flat-square&logo=linux&logoColor=white)
+
+**Cryptography, Protocols & Standards**  
+![NIST PQC](https://img.shields.io/badge/NIST-FIPS_203_%7C_204-6B21A8?style=flat-square)
+![CycloneDX](https://img.shields.io/badge/CycloneDX-1.6_CBOM-0A66C2?style=flat-square)
+![MQTT](https://img.shields.io/badge/MQTT-Telemetry-660066?style=flat-square&logo=eclipse-mosquitto&logoColor=white)
+![Qiskit](https://img.shields.io/badge/Qiskit-Quantum_Proxy-6929C4?style=flat-square&logo=qiskit&logoColor=white)
+![AAS](https://img.shields.io/badge/AAS_v3.0-RAMI_4.0-334155?style=flat-square)
+
+**Languages & Quality Gates**  
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-Systems-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-Services-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-Store--and--Forward-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Ruff & Mypy](https://img.shields.io/badge/Quality-ruff_%7C_mypy_%7C_pytest-16A34A?style=flat-square)
+
+</div>
 
 <details>
-<summary><strong>🔬 Our Engineering Philosophy</strong></summary>
+<summary><strong>🔬 Our Engineering Philosophy (Click to expand)</strong></summary>
 
 - **Zero-Mock Production Code**: We ship real implementations, real cryptographic primitives, and deterministic hardware/protocol integrations—never stubbed pipelines or simulated security guarantees in production paths.
 - **ARM64 & Edge-First Optimization**: Every daemon, bridge, and inference pipeline is designed to run reliably on constrained edge targets (such as Raspberry Pi 5 and industrial ARM64 nodes) with predictable memory, CPU, and disk footprints.
-- **Open Standards Alignment**: We build directly against peer-reviewed and ratified specifications, including **NIST FIPS 203** (ML-KEM), **NIST FIPS 204** (ML-DSA), **NIST SP 800-22 / 800-90B**, **CycloneDX 1.6**, **SARIF 2.1.0**, and **ROS 2**.
+- **Open Standards Alignment**: We build directly against peer-reviewed and ratified specifications, including **NIST FIPS 203** (ML-KEM), **NIST FIPS 204** (ML-DSA), **NIST SP 800-22 / 800-90B**, **CycloneDX 1.6**, **SARIF 2.1.0**, **AAS v3.0**, and **ROS 2**.
 - **Strict Quality Gates**: All Python repositories enforce Python 3.11+, `ruff` linting/formatting, strict `mypy` type checking, and `pytest` verification.
-
-</details>
-
-<details>
-<summary><strong>🌱 Broader Deep Tech & AgTech Mission</strong></summary>
-
-Beyond post-quantum security tooling, Corax CoLAB engineers sovereign, local-first cyber-physical systems—**from silicon to soil**:
-
-- **GAP (Green Automated Platform)**: 100% on-premises orchestration platform with decentralized CBBA swarm task auctioning, kernel-level **B.A.T.M.A.N.-adv** Layer-2 mesh (`bat0`), **AAS v3.0 / RAMI 4.0** digital twins, and **ROS 2 Jazzy + Gazebo Harmonic** Sim2Real pipelines.
-- **4-Unit Autonomous Swarm**: **GAPbot** (18-DOF bionic hexapod with STANAG 4680 SFCW GPR/EMI demining & VRA), **GAPcrawler** (18.5 kg tracked manipulator with 30 kg crane & Ultrasonic NDT), **GAPdrone** (14.2 kg MTOW UAV with 5.5 kg magnetic airlift winch, FLIR thermal & FAST-LIO2 SLAM), and **GAPpod** (2.4 kW solar off-grid base station with <45s pneumatic battery swap).
-- **Sub-15ms Edge AI**: Deploying computer vision and sensor fusion on **Raspberry Pi 5** and **Hailo-15/8L** NPUs (26 TOPS) with zero cloud dependency.
-- **More Open Source**: Explore the public GAP Ecosystem showcase ([`CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot`](https://github.com/PelleNybe/CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot)) and [`Crypto-MCP-Server---by-Corax-CoLAB`](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB).
 
 </details>
 
@@ -87,15 +199,26 @@ Beyond post-quantum security tooling, Corax CoLAB engineers sovereign, local-fir
 
 All repositories under **Corax CoLAB** inherit organization-wide governance, security, and contribution standards:
 
-- 📜 [**Contributing Guidelines**](https://github.com/CoraxCoLAB/.github/blob/main/CONTRIBUTING.md) — Python 3.11+, `uv`/`pip`, `ruff`, `mypy`, `pytest`, and Conventional Commits
-- 🔐 [**Security Policy**](https://github.com/CoraxCoLAB/.github/blob/main/SECURITY.md) — Coordinated vulnerability disclosure & SLAs for cryptographic and daemon code
-- 🤝 [**Code of Conduct**](https://github.com/CoraxCoLAB/.github/blob/main/CODE_OF_CONDUCT.md) — Contributor Covenant v2.1
-- 💬 [**Support & Consulting**](https://github.com/CoraxCoLAB/.github/blob/main/SUPPORT.md) — Community channels and commercial inquiries
+| Document | Scope |
+| :--- | :--- |
+| 📜 [**Contributing Guidelines**](https://github.com/CoraxCoLAB/.github/blob/main/CONTRIBUTING.md) | Python 3.11+, `uv`/`pip`, `ruff`, `mypy`, `pytest`, and Conventional Commits |
+| 🔐 [**Security Policy**](https://github.com/CoraxCoLAB/.github/blob/main/SECURITY.md) | Coordinated vulnerability disclosure & SLAs for cryptographic and daemon code |
+| 🤝 [**Code of Conduct**](https://github.com/CoraxCoLAB/.github/blob/main/CODE_OF_CONDUCT.md) | Contributor Covenant v2.1 |
+| 💬 [**Support & Consulting**](https://github.com/CoraxCoLAB/.github/blob/main/SUPPORT.md) | Community channels, industrial R&D collaborations & commercial inquiries |
 
 ---
 
-## 👤 Creators & Leadership
+## 👤 Creators & Contact
 
-- **Organization**: [Corax CoLAB](https://coraxcolab.com) — Gothenburg, Sweden ([Docs](https://coraxcolab.com/en/docs) · [Open Source](https://coraxcolab.com/en/open-source) · [`info@coraxcolab.com`](mailto:info@coraxcolab.com))
-- **Founder & Lead Developer**: Pelle Nyberg ([GitHub: `@PelleNybe`](https://github.com/PelleNybe) · [LinkedIn](https://www.linkedin.com/in/pellenyberg))
-- **Channels**: [LinkedIn](https://www.linkedin.com/company/corax-colab) · [X (`@Corax_CoLAB`)](https://x.com/Corax_CoLAB) · [YouTube (`@CoraxCoLAB`)](https://www.youtube.com/@CoraxCoLAB)
+<div align="center">
+
+**Corax CoLAB** — Gothenburg, Sweden  
+Founded & led by **Pelle Nyberg** ([`@PelleNybe`](https://github.com/PelleNybe) · [LinkedIn](https://www.linkedin.com/in/pellenyberg))
+
+[![Email](https://img.shields.io/badge/Contact-info%40coraxcolab.com-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:info@coraxcolab.com)
+[![Website](https://img.shields.io/badge/Web-coraxcolab.com-1E293B?style=flat-square&logo=google-chrome&logoColor=white)](https://coraxcolab.com)
+[![X](https://img.shields.io/badge/X-%40Corax__CoLAB-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Corax_CoLAB)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Corax_CoLAB-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/corax-colab)
+[![YouTube](https://img.shields.io/badge/YouTube-%40CoraxCoLAB-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@CoraxCoLAB)
+
+</div>
