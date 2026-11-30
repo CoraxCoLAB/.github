@@ -118,9 +118,9 @@ flowchart TB
 
 <p align="center">
   <img src="https://github.com/CoraxCoLAB/.github/blob/59daaafddc4d41213ffb5122e977ec357b127f09/assets/GAPbot_in_forest.jpeg" width="24%" alt="GAPbot" />
-  <img src="https://coraxcolab.com/path-to-gapcrawler.jpg" width="24%" alt="GAPcrawler" />
-  <img src="https://coraxcolab.com/path-to-gapdrone.jpg" width="24%" alt="GAPdrone" />
-  <img src="https://coraxcolab.com/path-to-gappod.jpg" width="24%" alt="GAPpod" />
+  <img src="https://github.com/CoraxCoLAB/.github/blob/b5149e08402b98f55ee20e9a78cd5a73b8718cd3/assets/GAPcrawler_in_vent_duct.jpeg" width="24%" alt="GAPcrawler" />
+  <img src="https://github.com/CoraxCoLAB/.github/blob/b5149e08402b98f55ee20e9a78cd5a73b8718cd3/assets/coraxcolab_web_hero_forestry_poster.webp" width="24%" alt="GAPdrone" />
+  <img src="https://github.com/CoraxCoLAB/.github/blob/b5149e08402b98f55ee20e9a78cd5a73b8718cd3/assets/coraxcolab_web_gappod_hotswap.png" width="24%" alt="GAPpod" />
 </p>
 -->
 
