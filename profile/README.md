@@ -118,7 +118,7 @@ flowchart TB
 
 <!-- TIPS: Här kan du lägga in en horisontell bildrad med foton/renderingar från coraxcolab.com:
 <p align="center">
-  <img src="https://coraxcolab.com/path-to-gapbot.jpg" width="24%" alt="GAPbot" />
+  <img src="https://github.com/CoraxCoLAB/.github/blob/59daaafddc4d41213ffb5122e977ec357b127f09/assets/GAPbot_in_forest.jpeg" width="24%" alt="GAPbot" />
   <img src="https://coraxcolab.com/path-to-gapcrawler.jpg" width="24%" alt="GAPcrawler" />
   <img src="https://coraxcolab.com/path-to-gapdrone.jpg" width="24%" alt="GAPdrone" />
   <img src="https://coraxcolab.com/path-to-gappod.jpg" width="24%" alt="GAPpod" />
