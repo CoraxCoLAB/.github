@@ -116,7 +116,6 @@ flowchart TB
 | **🚁 GAPdrone** | 14.2 kg MTOW Autonomous UAV | 5.5 kg magnetic airlift winch, FLIR thermal imaging & FAST-LIO2 LiDAR SLAM |
 | **☀️ GAPpod** | Autonomous Off-Grid Base Station | 2.4 kW solar microgrid, local compute hub & `<45s` pneumatic battery swap |
 
-<!-- TIPS: Här kan du lägga in en horisontell bildrad med foton/renderingar från coraxcolab.com:
 <p align="center">
   <img src="https://github.com/CoraxCoLAB/.github/blob/59daaafddc4d41213ffb5122e977ec357b127f09/assets/GAPbot_in_forest.jpeg" width="24%" alt="GAPbot" />
   <img src="https://coraxcolab.com/path-to-gapcrawler.jpg" width="24%" alt="GAPcrawler" />
