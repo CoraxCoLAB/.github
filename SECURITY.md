@@ -6,10 +6,10 @@
 
 This policy applies to all repositories maintained under [`https://github.com/CoraxCoLAB`](https://github.com/CoraxCoLAB), including:
 
-- **`pq-edge-bridge`** — Post-quantum key encapsulation (`ML-KEM-768`), digital signatures (`ML-DSA-65`), MQTT/ROS 2 transport security, and SQLite store-and-forward persistence.
-- **`cbom-guard`** — AST/X.509 cryptographic scanning, CycloneDX 1.6 CBOM generation, SARIF reporting, and GitHub Action execution safety.
-- **`qcloak-proxy`** — Quantum circuit obfuscation, circuit cutting, FastAPI proxy endpoints, and `BackendV2` integration boundaries.
-- **`qentropyd`** — Linux QRNG entropy mixing, NIST SP 800-22 / 800-90B health-test gating, `/dev/urandom` `ioctl` interactions, privilege separation, and Prometheus metrics exposure.
+- **`pq-edge-bridge`** — Post-quantum key encapsulation (`ML-KEM-768`), digital signatures (`ML-DSA-65`), `AES-256-GCM` payload encryption, MQTT/ROS 2 transport security, and offline SQLite WAL store-and-forward persistence.
+- **`cbom-guard`** — AST/X.509 cryptographic scanning, CycloneDX 1.6 CBOM generation, SARIF 2.1.0 reporting, and GitHub Action execution safety.
+- **`qcloak-proxy`** — Quantum circuit obfuscation, CSPRNG qubit permutation, circuit cutting, FastAPI proxy endpoints, and `BackendV2` integration boundaries.
+- **`qentropyd`** — Linux QRNG/Qiskit/`/dev/hwrng` entropy mixing, NIST SP 800-22 / 800-90B health-test gating, fail-closed `/dev/urandom` `ioctl` interactions, privilege separation, and Prometheus metrics exposure.
 
 ## Reporting a Vulnerability
 

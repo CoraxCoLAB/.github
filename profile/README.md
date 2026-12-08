@@ -68,10 +68,10 @@ flowchart LR
 
 | Repository | Purpose | Key Capabilities & Standards | License |
 | :--- | :--- | :--- | :---: |
-| [**`pq-edge-bridge`**](https://github.com/CoraxCoLAB/pq-edge-bridge) | Post-Quantum Telemetry Bridge for Edge & IoT | `ML-KEM-768`, `ML-DSA-65`, MQTT, ROS 2, SQLite store-and-forward | `Apache-2.0` |
-| [**`cbom-guard`**](https://github.com/CoraxCoLAB/cbom-guard) | Automated PQC Codebase Scanner & GitHub Action | Tree-sitter AST, CycloneDX 1.6 CBOM, SARIF, Python / C++ / Go / JS / X.509 | `MIT` |
-| [**`qcloak-proxy`**](https://github.com/CoraxCoLAB/qcloak-proxy) | Privacy Proxy for Cloud Quantum Computers | Qiskit obfuscation, circuit cutting, FastAPI, `BackendV2` plugin | `Apache-2.0` |
-| [**`qentropyd`**](https://github.com/CoraxCoLAB/qentropyd) | Self-Verifying Quantum Entropy Daemon for Linux | QRNG XOR-mixing, NIST SP 800-22 / 90B gate, `ioctl`/paranoid `/dev/urandom`, Prometheus | `MIT` |
+| [**`pq-edge-bridge`**](https://github.com/CoraxCoLAB/pq-edge-bridge) | Post-Quantum Telemetry Bridge for Edge & IoT | `ML-KEM-768`, `ML-DSA-65`, `AES-256-GCM`, MQTT, ROS 2/DDS, offline SQLite WAL store-and-forward | `Apache-2.0` |
+| [**`cbom-guard`**](https://github.com/CoraxCoLAB/cbom-guard) | Automated PQC Codebase Scanner & GitHub Action | Tree-sitter AST, CycloneDX 1.6 CBOM, SARIF 2.1.0, PR remediation bot, Python / C++ / Go / JS / X.509 | `MIT` |
+| [**`qcloak-proxy`**](https://github.com/CoraxCoLAB/qcloak-proxy) | Privacy Proxy for Cloud Quantum Computers | CSPRNG qubit permutation, dummy-gate obfuscation, circuit cutting, FastAPI, Qiskit `BackendV2` | `Apache-2.0` |
+| [**`qentropyd`**](https://github.com/CoraxCoLAB/qentropyd) | Self-Verifying Quantum Entropy Daemon for Linux | Multi-source QRNG/Qiskit/`/dev/hwrng` XOR-mixing, NIST SP 800-22 / 90B gate, fail-closed `ioctl`, Prometheus | `MIT` |
 
 ---
 
@@ -122,7 +122,6 @@ flowchart TB
   <img src="https://github.com/CoraxCoLAB/.github/blob/b5149e08402b98f55ee20e9a78cd5a73b8718cd3/assets/coraxcolab_web_hero_forestry_poster.webp" width="24%" alt="GAPdrone" />
   <img src="https://github.com/CoraxCoLAB/.github/blob/b5149e08402b98f55ee20e9a78cd5a73b8718cd3/assets/coraxcolab_web_gappod_hotswap.png" width="24%" alt="GAPpod" />
 </p>
--->
 
 ---
 
@@ -151,7 +150,8 @@ In addition to the repositories hosted directly in this organization, core GAP s
 | Project (`@PelleNybe`) | Domain | Highlights |
 | :--- | :--- | :--- |
 | [**`CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot`**](https://github.com/PelleNybe/CoraxCoLABs-GAP-GreenAutomatedPlatform---GAPbot) | Edge AI & Robotics | Public showcase of the GAP orchestration platform, hexapod robotics & Sim2Real architecture |
-| [**`Crypto-MCP-Server---by-Corax-CoLAB`**](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB) | AI Agents & Cryptography | Model Context Protocol (MCP) server for cryptographic operations & tooling |
+| [**`qaegis`**](https://github.com/PelleNybe/qaegis) | Quantum-Secured Edge AI | Unifies NIST PQC (`ML-KEM`/`ML-DSA`/`SLH-DSA`), adaptive AI firewalls & QRNG Merkle audit logs |
+| [**`Crypto-MCP-Server---by-Corax-CoLAB`**](https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB) | AI Agents & Web3 | Model Context Protocol (MCP) orchestrator for multi-agent market intelligence & Web3 workflows |
 
 ---
 
@@ -187,11 +187,21 @@ In addition to the repositories hosted directly in this organization, core GAP s
 
 - **Zero-Mock Production Code**: We ship real implementations, real cryptographic primitives, and deterministic hardware/protocol integrations—never stubbed pipelines or simulated security guarantees in production paths.
 - **ARM64 & Edge-First Optimization**: Every daemon, bridge, and inference pipeline is designed to run reliably on constrained edge targets (such as Raspberry Pi 5 and industrial ARM64 nodes) with predictable memory, CPU, and disk footprints.
-- **Open Standards Alignment**: We build directly against peer-reviewed and ratified specifications, including **NIST FIPS 203** (ML-KEM), **NIST FIPS 204** (ML-DSA), **NIST SP 800-22 / 800-90B**, **CycloneDX 1.6**, **SARIF 2.1.0**, **AAS v3.0**, and **ROS 2**.
+- **Open Standards & Compliance as Code**: We build directly against peer-reviewed and regulatory specifications, including **NIST FIPS 203** (ML-KEM), **NIST FIPS 204** (ML-DSA), **NIST SP 800-22 / 800-90B**, **CycloneDX 1.6**, **SARIF 2.1.0**, **AAS v3.0 / RAMI 4.0**, **ROS 2 Jazzy**, **ISO 13849-1 PL d**, **EU Cyber Resilience Act (CRA)**, **EU AI Act**, and **EUDR (EU 2023/1115)**.
 - **Strict Quality Gates**: All Python repositories enforce Python 3.11+, `ruff` linting/formatting, strict `mypy` type checking, and `pytest` verification.
 
 </details>
 
+<details>
+<summary><strong>🌍 Operational Verticals, GAP ForestFlow & Regulatory Compliance (Click to expand)</strong></summary>
+
+Corax CoLAB deploys sovereign cyber-physical systems across four core verticals (**Industry**, **Infrastructure**, **Agritech & Forestry**, and **Emergency Response / Dual-Use Defense**):
+
+- **GAP ForestFlow & EUDR Compliance**: Precision forestry automation aligning field telemetry with **EUDR (EU 2023/1115)**, **StanForD 2010**, **EU CSRD**, and **Web3 / JSON-LD** digital passports ([Forestry Vertical](https://coraxcolab.com/en/enterprise/forestry)).
+- **Industry 4.0 & Infrastructure**: **AAS v3.0 / RAMI 4.0** digital twins, **SAP S/4HANA** predictive maintenance integration, and Ultrasonic NDT / 10 Hz Hazmat inspection ([Solutions & Use Cases](https://coraxcolab.com/en/gap/use-cases)).
+- **Emergency Response & Humanitarian Demining**: Off-grid swarm coordination with 36.8°C LWIR thermal Search & Rescue and **NATO STANAG 4680** SFCW GPR/EMI demining ([Platform Overview](https://coraxcolab.com/en/gap) · [Benchmarks](https://coraxcolab.com/en/gap/benchmarks) · [Customer Cases](https://coraxcolab.com/en/gap/cases)).
+
+</details>
 ---
 
 ## 🧭 Organization & Community Standards
@@ -216,6 +226,8 @@ Founded & led by **Pelle Nyberg** ([`@PelleNybe`](https://github.com/PelleNybe) 
 
 [![Email](https://img.shields.io/badge/Contact-info%40coraxcolab.com-0A66C2?style=flat-square&logo=gmail&logoColor=white)](mailto:info@coraxcolab.com)
 [![Website](https://img.shields.io/badge/Web-coraxcolab.com-1E293B?style=flat-square&logo=google-chrome&logoColor=white)](https://coraxcolab.com)
+[![Articles](https://img.shields.io/badge/Insights-Articles-0F766E?style=flat-square&logo=bookstack&logoColor=white)](https://coraxcolab.com/en/aktuellt/artiklar)
+[![Podcast](https://img.shields.io/badge/Media-Podcast-6B21A8?style=flat-square&logo=spotify&logoColor=white)](https://coraxcolab.com/en/aktuellt/podcast)
 [![X](https://img.shields.io/badge/X-%40Corax__CoLAB-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/Corax_CoLAB)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Corax_CoLAB-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/corax-colab)
 [![YouTube](https://img.shields.io/badge/YouTube-%40CoraxCoLAB-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@CoraxCoLAB)

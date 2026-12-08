@@ -33,6 +33,7 @@ body:
         - NIST FIPS 203 / 204 (ML-KEM / ML-DSA)
         - NIST SP 800-22 / 800-90B
         - CycloneDX 1.6 / SARIF 2.1.0
+        - EU CRA / EU AI Act / EUDR Compliance
         - MQTT / ROS 2
         - Qiskit / Quantum Cloud
         - Linux Kernel / ARM64 Edge
